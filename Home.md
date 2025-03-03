@@ -1,1 +1,1 @@
-Welcome to the ChlaotSolution wiki!
+Project description is at GitBook (link is missing now).
